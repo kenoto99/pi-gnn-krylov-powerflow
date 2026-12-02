@@ -1,0 +1,5 @@
+                  n  ok          ms  iterations  calls  used  fallback           mae
+method                                                                              
+BudgetHybrid     39  39  181.389691         300    291   291        12  1.982535e-12
+BudgetKrylov     39  39  133.656287         297    288   288         6  1.246692e-12
+BudgetOptimized  39  39  141.427535         297    288   288         9  1.677886e-12

@@ -1,0 +1,7 @@
+                n  ok          ms  iterations  calls  used  fallback           mae
+method                                                                            
+Ablation       39  39   25.500447         345      0     0         0  2.794932e-12
+BudgetControl  39  39   25.554137         297      0     0       288  1.410360e-15
+BudgetHybrid   39  39  160.318235         300    291   291        12  1.982535e-12
+Integrated     39  39   26.354785         345      0     0         0  2.794932e-12
+SparsePlain    39  39   21.322081         297      0     0         0  0.000000e+00

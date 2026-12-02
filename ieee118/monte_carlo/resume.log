@@ -1,0 +1,125 @@
+Checkpoint: 32/100
+Checkpoint: 33/100
+Checkpoint: 34/100
+Checkpoint: 35/100
+Checkpoint: 36/100
+Checkpoint: 37/100
+Checkpoint: 38/100
+Checkpoint: 39/100
+Checkpoint: 40/100
+Checkpoint: 41/100
+ gate    method  runs  converged  median_ms  calls  used  iterations  fallbacks      max_mae
+0.000    Sparse    41         41  21.947908      0     0         308          0 0.000000e+00
+0.001 Classical    41         41 139.878234      0     0         349          0 3.486359e-12
+0.001     Gated    41         41 231.832824    138    22         349          0 3.503608e-12
+0.010 Classical    41         41 160.092095      0     0         378          0 1.858344e-12
+0.010     Gated    41         41 182.156419     13     8         378          0 1.858344e-12
+0.050 Classical    41         41 152.307956      0     0         379          0 5.440698e-12
+0.050     Gated    41         41 151.062369      0     0         379          0 5.440698e-12
+Checkpoint: 42/100
+Checkpoint: 43/100
+Checkpoint: 44/100
+Checkpoint: 45/100
+Checkpoint: 46/100
+Checkpoint: 47/100
+Checkpoint: 48/100
+Checkpoint: 49/100
+Checkpoint: 50/100
+Checkpoint: 51/100
+ gate    method  runs  converged  median_ms  calls  used  iterations  fallbacks      max_mae
+0.000    Sparse    51         51  22.102670      0     0         388          0 0.000000e+00
+0.001 Classical    51         51 150.533275      0     0         439          0 3.486359e-12
+0.001     Gated    51         51 232.747682    171    26         440          0 3.503608e-12
+0.010 Classical    51         51 182.657189      0     0         475          0 1.858344e-12
+0.010     Gated    51         51 201.171515     15     9         475          0 1.858344e-12
+0.050 Classical    51         51 166.300667      0     0         476          0 5.440698e-12
+0.050     Gated    51         51 164.346852      0     0         476          0 5.440698e-12
+Checkpoint: 52/100
+Checkpoint: 53/100
+Checkpoint: 54/100
+Checkpoint: 55/100
+Checkpoint: 56/100
+Checkpoint: 57/100
+Checkpoint: 58/100
+Checkpoint: 59/100
+Checkpoint: 60/100
+Checkpoint: 61/100
+ gate    method  runs  converged  median_ms  calls  used  iterations  fallbacks      max_mae
+0.000    Sparse    61         61  23.236450      0     0         460          0 0.000000e+00
+0.001 Classical    61         61 174.163521      0     0         521          0 3.486359e-12
+0.001     Gated    61         61 235.857572    202    30         522          0 3.503608e-12
+0.010 Classical    61         61 193.344669      0     0         562          0 1.858344e-12
+0.010     Gated    61         61 206.539268     15     9         562          0 1.858344e-12
+0.050 Classical    61         61 180.521710      0     0         563          0 5.440698e-12
+0.050     Gated    61         61 190.413259      0     0         563          0 5.440698e-12
+Checkpoint: 62/100
+Checkpoint: 63/100
+Checkpoint: 64/100
+Checkpoint: 65/100
+Checkpoint: 66/100
+Checkpoint: 67/100
+Checkpoint: 68/100
+Checkpoint: 69/100
+Checkpoint: 70/100
+Checkpoint: 71/100
+Checkpoint: 72/100
+Checkpoint: 73/100
+Checkpoint: 74/100
+Checkpoint: 75/100
+Checkpoint: 76/100
+Checkpoint: 77/100
+ gate    method  runs  converged  median_ms  calls  used  iterations  fallbacks      max_mae
+0.000    Sparse    77         77  23.643207      0     0         584          0 0.000000e+00
+0.001 Classical    77         77 196.953289      0     0         658          0 3.486359e-12
+0.001     Gated    77         77 250.182467    253    39         660          0 3.503608e-12
+0.010 Classical    77         77 202.094782      0     0         714          0 1.858344e-12
+0.010     Gated    77         77 213.083565     18    12         714          0 1.858344e-12
+0.050 Classical    77         77 206.166785      0     0         715          0 5.440698e-12
+0.050     Gated    77         77 204.116572      0     0         715          0 5.440698e-12
+Checkpoint: 78/100
+Checkpoint: 79/100
+Checkpoint: 80/100
+Checkpoint: 81/100
+Checkpoint: 82/100
+Checkpoint: 83/100
+Checkpoint: 84/100
+Checkpoint: 85/100
+Checkpoint: 86/100
+Checkpoint: 87/100
+ gate    method  runs  converged  median_ms  calls  used  iterations  fallbacks      max_mae
+0.000    Sparse    87         87  23.626420      0     0         658          0 0.000000e+00
+0.001 Classical    87         87 200.911915      0     0         743          0 3.486359e-12
+0.001     Gated    87         87 250.182467    282    42         745          0 3.503608e-12
+0.010 Classical    87         87 212.055231      0     0         804          0 1.858344e-12
+0.010     Gated    87         87 216.187344     20    14         804          0 1.858344e-12
+0.050 Classical    87         87 215.643884      0     0         805          0 5.440698e-12
+0.050     Gated    87         87 204.319086      0     0         805          0 5.440698e-12
+Checkpoint: 88/100
+Checkpoint: 89/100
+Checkpoint: 90/100
+Checkpoint: 91/100
+Checkpoint: 92/100
+Checkpoint: 93/100
+Checkpoint: 94/100
+Checkpoint: 95/100
+Checkpoint: 96/100
+Checkpoint: 97/100
+ gate    method  runs  converged  median_ms  calls  used  iterations  fallbacks      max_mae
+0.000    Sparse    97         97  23.723727      0     0         731          0 0.000000e+00
+0.001 Classical    97         97 201.420927      0     0         826          0 3.486359e-12
+0.001     Gated    97         97 268.888948    314    45         828          0 3.503608e-12
+0.010 Classical    97         97 219.611585      0     0         893          0 1.858344e-12
+0.010     Gated    97         97 220.169733     25    16         893          0 1.858344e-12
+0.050 Classical    97         97 220.888457      0     0         895          0 5.440698e-12
+0.050     Gated    97         97 217.417078      0     0         895          0 5.440698e-12
+Checkpoint: 98/100
+Checkpoint: 99/100
+Checkpoint: 100/100
+ gate    method  runs  converged  median_ms  calls  used  iterations  fallbacks      max_mae
+0.000    Sparse   100        100  23.829422      0     0         752          0 0.000000e+00
+0.001 Classical   100        100 203.338239      0     0         850          0 3.486359e-12
+0.001     Gated   100        100 255.812606    318    45         852          0 3.503608e-12
+0.010 Classical   100        100 218.826148      0     0         917          0 1.858344e-12
+0.010     Gated   100        100 219.011552     25    16         917          0 1.858344e-12
+0.050 Classical   100        100 220.887342      0     0         919          0 5.440698e-12
+0.050     Gated   100        100 216.519679      0     0         919          0 5.440698e-12
