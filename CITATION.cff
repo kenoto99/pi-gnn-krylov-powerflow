@@ -1,27 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
 title: "Residual-Gated PI-GNN-Assisted Krylov Solver for AC Power Flow: code and data"
-version: 1.0.0
-date-released: 2026-12-02
+version: 1.1.0
+date-released: 2026-12-04
 license: MIT
 repository-code: "https://github.com/kenoto99/pi-gnn-krylov-powerflow"
 authors:
-  - family-names: Chooseang
-    given-names: Thananan
-    orcid: "https://orcid.org/0009-0008-1143-9955"
-    affiliation: "Pathum Thani Technical College"
-  - family-names: Ratchatasomboon
-    given-names: Wanchai
-    orcid: "https://orcid.org/0009-0002-4173-8098"
-    affiliation: "Samut Sakhon Technical College"
-  - family-names: Sonasang
-    given-names: Somchat
-    orcid: "https://orcid.org/0000-0002-3261-4547"
-    affiliation: "Nakhon Phanom University"
   - family-names: Phanrattanachai
     given-names: Kritphon
     orcid: "https://orcid.org/0000-0002-7882-8006"
     affiliation: "Phetchabun Rajabhat University"
+  - family-names: Sonasang
+    given-names: Somchat
+    orcid: "https://orcid.org/0000-0002-3261-4547"
+    affiliation: "Nakhon Phanom University"
   - family-names: Angkawisittpan
     given-names: Niwat
     orcid: "https://orcid.org/0000-0001-5413-8417"
@@ -30,9 +22,14 @@ authors:
     given-names: Prakasit
     orcid: "https://orcid.org/0000-0002-2252-744X"
     affiliation: "Udon Thani Technical College"
+  - family-names: Boonraksa
+    given-names: Promphak
+    affiliation: "Rajamangala University of Technology Suvarnabhumi"
 keywords:
   - AC power flow
+  - active distribution networks
   - Krylov subspace
   - graph neural network
   - Schur complement
   - quantum-classical computing
+  - vehicle-to-grid

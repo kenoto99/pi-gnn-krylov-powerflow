@@ -2,9 +2,9 @@
 
 Code and data for the manuscript
 
-> T. Chooseang, W. Ratchatasomboon, S. Sonasang, K. Phanrattanachai, N. Angkawisittpan, and P. Prabpal, "Residual-Gated Physics-Informed Graph Neural Network-Assisted Krylov Solver for AC Power Flow: A Comparative Assessment of Classical and Quantum Refinement," submitted to *IEEE Transactions on Power Systems*.
+> K. Phanrattanachai, S. Sonasang, N. Angkawisittpan, P. Prabpal, and P. Boonraksa, "Residual-Gated Physics-Informed Graph Neural Network-Assisted Krylov Solver for AC Power Flow: A Comparative Assessment of Classical and Quantum Refinement," submitted to *IEEE Transactions on Smart Grid*.
 
-Corresponding author: Prakasit Prabpal (prakasit.pra@udontech.ac.th).
+Corresponding author: Promphak Boonraksa (promphak.b@rmutsb.ac.th).
 
 The repository contains the solver implementation, trained model checkpoints, the raw CSV results behind every table and figure of the manuscript, and the scripts that regenerate the figures. Quantum circuits are evaluated with an ideal state-vector simulation written in NumPy; no quantum hardware or quantum SDK is required.
 
@@ -16,7 +16,7 @@ The repository contains the solver implementation, trained model checkpoints, th
 | `radial_benchmark/component_ablation/` | Component-wise ablation, restricted-ILU integration, severe-loading and N-1 contingency experiments, with their own README files. |
 | `ieee118/reference/` | IEEE 118-bus mixed-bus classical validation (`case118.py` from MATPOWER/PYPOWER). |
 | `ieee118/monte_carlo/` | IEEE 118-bus 100-scenario Monte Carlo study with checkpoints and resume script. |
-| `verification/` | Independent numerical verification of the 118-bus reference solutions (Powell hybrid root finding) and its outputs. |
+| `verification/` | Independent numerical verification of the 118-bus reference solutions (Powell hybrid root finding) and its outputs. `verification/feeder_data/` checks the 33- and 69-bus feeder tables against MATPOWER and reproduces the daily reference results (Table V of the manuscript). |
 | `data/` | Consolidated CSV files used for the manuscript tables and figures (`data/118/` and `data/monte_carlo/` for the 118-bus studies). |
 | `figures/` | Scripts that regenerate the manuscript figures from `data/`. |
 
@@ -77,6 +77,13 @@ Numerical verification of the 118-bus reference:
 python verification/verify.py
 ```
 
+Feeder-data check and daily reference reproduction (numpy only; pass the path of `radial_benchmark/`):
+
+```
+python verification/feeder_data/cmp_matpower.py radial_benchmark
+python verification/feeder_data/repro_daily.py radial_benchmark
+```
+
 Figures (run from the repository root; PDFs are written to `figures/`):
 
 ```
@@ -87,7 +94,8 @@ python figures/make_mc_figure.py
 ## Notes
 
 - Runtimes are wall-clock measurements on the authors' machines and depend on hardware and system load. The `data/` files hold the values reported in the manuscript.
-- Loads and PV profiles are synthetic. The radial feeders use the line and load data of Baran and Wu (1989).
+- Loads and PV profiles are synthetic. The radial feeders use the line and load data of Baran and Wu (1989), stored as fixed tables in `radial_benchmark/base.py` (33-bus) and `radial_benchmark/feeder69.py` (69-bus). Both tables agree with the MATPOWER `case33bw` (32 in-service branches) and `case69` files to within 1.5e-16 relative error; see `verification/feeder_data/`.
+- All reported 69-bus results load `feeder69.py`. The optional `pandapower` branch inside `base.network(69)` is not used by any reported experiment, and pandapower is not required.
 - The quantum circuits are simulated ideally. No quantum advantage is claimed.
 
 ## License

@@ -1,16 +1,43 @@
 {
   "title": "Residual-Gated PI-GNN-Assisted Krylov Solver for AC Power Flow: code and data",
   "upload_type": "software",
-  "description": "Code, trained checkpoints and raw CSV results for the manuscript \"Residual-Gated Physics-Informed Graph Neural Network-Assisted Krylov Solver for AC Power Flow: A Comparative Assessment of Classical and Quantum Refinement\" (submitted to IEEE Transactions on Power Systems). Includes the 33- and 69-bus radial benchmarks, IEEE 118-bus reference and Monte Carlo studies, numerical verification, and figure scripts.",
+  "description": "Code, trained checkpoints and raw CSV results for the manuscript \"Residual-Gated Physics-Informed Graph Neural Network-Assisted Krylov Solver for AC Power Flow: A Comparative Assessment of Classical and Quantum Refinement\" (submitted to IEEE Transactions on Smart Grid). Includes the 33- and 69-bus radial benchmarks, IEEE 118-bus reference and Monte Carlo studies, numerical and feeder-data verification, and figure scripts.",
   "creators": [
-    {"name": "Chooseang, Thananan", "orcid": "0009-0008-1143-9955", "affiliation": "Pathum Thani Technical College"},
-    {"name": "Ratchatasomboon, Wanchai", "orcid": "0009-0002-4173-8098", "affiliation": "Samut Sakhon Technical College"},
-    {"name": "Sonasang, Somchat", "orcid": "0000-0002-3261-4547", "affiliation": "Nakhon Phanom University"},
-    {"name": "Phanrattanachai, Kritphon", "orcid": "0000-0002-7882-8006", "affiliation": "Phetchabun Rajabhat University"},
-    {"name": "Angkawisittpan, Niwat", "orcid": "0000-0001-5413-8417", "affiliation": "Mahasarakham University"},
-    {"name": "Prabpal, Prakasit", "orcid": "0000-0002-2252-744X", "affiliation": "Udon Thani Technical College"}
+    {
+      "name": "Phanrattanachai, Kritphon",
+      "orcid": "0000-0002-7882-8006",
+      "affiliation": "Phetchabun Rajabhat University"
+    },
+    {
+      "name": "Sonasang, Somchat",
+      "orcid": "0000-0002-3261-4547",
+      "affiliation": "Nakhon Phanom University"
+    },
+    {
+      "name": "Angkawisittpan, Niwat",
+      "orcid": "0000-0001-5413-8417",
+      "affiliation": "Mahasarakham University"
+    },
+    {
+      "name": "Prabpal, Prakasit",
+      "orcid": "0000-0002-2252-744X",
+      "affiliation": "Udon Thani Technical College"
+    },
+    {
+      "name": "Boonraksa, Promphak",
+      "affiliation": "Rajamangala University of Technology Suvarnabhumi"
+    }
   ],
   "license": "MIT",
-  "keywords": ["AC power flow", "Krylov subspace", "graph neural network", "Schur complement", "quantum-classical computing"],
-  "access_right": "open"
+  "keywords": [
+    "AC power flow",
+    "active distribution networks",
+    "Krylov subspace",
+    "graph neural network",
+    "Schur complement",
+    "quantum-classical computing",
+    "vehicle-to-grid"
+  ],
+  "access_right": "open",
+  "version": "1.1.0"
 }

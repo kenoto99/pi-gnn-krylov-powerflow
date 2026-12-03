@@ -1,0 +1,8 @@
+  worst [((np.int64(15), np.int64(16)), (1.289+1.721j), np.complex128(1.2889999999999997+1.7210000000000003j)), ((np.int64(10), np.int64(11)), (0.3744+0.1238j), np.complex128(0.37440000000000007+0.1238j)), ((np.int64(5), np.int64(25)), (0.203+0.1034j), np.complex128(0.20300000000000004+0.1034j))]
+case33bw.m baseMVA 10.0 branches M/C 37 32 onlyM [(7, 20), (8, 14), (11, 21), (17, 32), (24, 28)] onlyC [] inactive 5
+  max rel z diff (ohm): 1.4604149622137572e-16
+  max load diff (MW): 0.0 at bus 1 total MATPOWER kW (3715+2300j) code kW (3715+2300j)
+  worst [((np.int64(23), np.int64(24)), (0.7488+0.2475j), np.complex128(0.7488000000000001+0.24750000000000003j)), ((np.int64(9), np.int64(10)), (0.1872+0.0619j), np.complex128(0.18720000000000003+0.0619j)), ((np.int64(15), np.int64(16)), (0.3744+0.1238j), np.complex128(0.37440000000000007+0.1238j))]
+case69.m baseMVA 10.0 branches M/C 68 68 onlyM [] onlyC [] inactive 0
+  max rel z diff (ohm): 1.451089762747996e-16
+  max load diff (MW): 1.3877787807814457e-17 at bus 11 total MATPOWER kW (3802.0999999999995+2694.7j) code kW (3802.1000000000004+2694.7000000000003j)
