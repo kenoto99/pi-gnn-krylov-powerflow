@@ -1,17 +1,27 @@
 {
-  "title": "Residual-Gated PI-GNN-Assisted Krylov Solver for AC Power Flow: code and data",
+  "title": "Learned and Quantum Krylov Enrichment for AC Power Flow: code and data",
   "upload_type": "software",
-  "description": "Code, trained checkpoints and raw CSV results for the manuscript \"Residual-Gated Physics-Informed Graph Neural Network-Assisted Krylov Solver for AC Power Flow: A Comparative Assessment of Classical and Quantum Refinement\" (submitted to IEEE Transactions on Smart Grid). Includes the 33- and 69-bus radial benchmarks, IEEE 118-bus reference and Monte Carlo studies, numerical and feeder-data verification, and figure scripts.",
+  "description": "Code, trained checkpoints and raw CSV results for the manuscript \"Learned and Quantum Krylov Enrichment for AC Power Flow: A Matched Benchmark with Oracle Bounds\" (submitted to IEEE Access). Includes the 33- and 69-bus radial benchmarks, IEEE 118-bus contingency and Monte Carlo studies, the sparse Newton-Krylov benchmark on the PEGASE 1354-, 2869- and 9241-bus systems with GCRO-DR recycling and a loadability scan, the oracle bound on Krylov enrichment, numerical verification and figure scripts.",
   "creators": [
     {
-      "name": "Phanrattanachai, Kritphon",
-      "orcid": "0000-0002-7882-8006",
-      "affiliation": "Phetchabun Rajabhat University"
+      "name": "Chooseang, Thananan",
+      "orcid": "0009-0008-1143-9955",
+      "affiliation": "Pathum Thani Technical College"
+    },
+    {
+      "name": "Ratchatasomboon, Wanchai",
+      "orcid": "0009-0002-4173-8098",
+      "affiliation": "Samut Sakhon Technical College"
     },
     {
       "name": "Sonasang, Somchat",
       "orcid": "0000-0002-3261-4547",
       "affiliation": "Nakhon Phanom University"
+    },
+    {
+      "name": "Phanrattanachai, Kritphon",
+      "orcid": "0000-0002-7882-8006",
+      "affiliation": "Phetchabun Rajabhat University"
     },
     {
       "name": "Angkawisittpan, Niwat",
@@ -25,19 +35,20 @@
     },
     {
       "name": "Boonraksa, Promphak",
+      "orcid": "0000-0002-6255-0521",
       "affiliation": "Rajamangala University of Technology Suvarnabhumi"
     }
   ],
   "license": "MIT",
   "keywords": [
     "AC power flow",
-    "active distribution networks",
-    "Krylov subspace",
+    "Newton-Krylov methods",
+    "Krylov subspace recycling",
+    "deflation",
     "graph neural network",
-    "Schur complement",
-    "quantum-classical computing",
-    "vehicle-to-grid"
+    "variational quantum circuits",
+    "voltage stability"
   ],
   "access_right": "open",
-  "version": "1.1.0"
+  "version": "2.0.0"
 }
