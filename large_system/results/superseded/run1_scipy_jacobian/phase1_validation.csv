@@ -1,0 +1,17 @@
+case,buses,solver,converged,newton,inner,time_ms,max_abs_dV_vs_pandapower
+case118,118,direct,True,5,0,8.0,4.70e-12
+case118,118,ilu_gmres,True,5,10,19.0,4.70e-12
+case118,118,ilu_reuse,True,5,30,6.2,4.70e-12
+case118,118,gcrodr,True,4,20,5.3,2.37e-12
+case1354pegase,1354,direct,True,5,0,23.2,6.78e-14
+case1354pegase,1354,ilu_gmres,True,5,15,25.5,7.62e-14
+case1354pegase,1354,ilu_reuse,True,5,42,20.9,5.87e-14
+case1354pegase,1354,gcrodr,True,5,37,20.1,1.56e-13
+case2869pegase,2869,direct,True,5,0,48.1,9.41e-14
+case2869pegase,2869,ilu_gmres,True,5,19,59.4,1.42e-13
+case2869pegase,2869,ilu_reuse,True,5,40,39.0,1.07e-13
+case2869pegase,2869,gcrodr,True,5,35,41.4,9.14e-13
+case9241pegase,9241,direct,True,6,0,187.4,3.51e-13
+case9241pegase,9241,ilu_gmres,True,6,29,261.9,5.51e-13
+case9241pegase,9241,ilu_reuse,True,6,64,177.1,6.67e-13
+case9241pegase,9241,gcrodr,True,6,91,263.7,4.68e-13
